@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tyge Corbitt for President 2028</title>
+<meta name="description" content="A mock 2028 presidential campaign website made for a government class project. It has an About Me section, running mate, slogan, a mock social media post, four issue stances tied to presidential powers, a First 100 Days plan, cabinet picks and a budget proposal. Styled in red, white and blue like a real campaign site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1730);--soft:light-dark(#f2f4f8,#132447);--ink:light-dark(#0e1726,#f4f6fb);--mute:light-dark(#4a5568,#b8c2d6);--red:#c8102e;--blue:light-dark(#0a3161,#1d4f9c);--line:light-dark(#dde2ea,#24396a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0 0 .4em;font-weight:900}
+h2{font-size:clamp(30px,5vw,46px)}h3{font-size:21px;line-height:1.2}
+p{margin:0 0 1em;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:64px 0;scroll-margin-top:64px}
+.note{font-size:13px;color:var(--mute)}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--blue);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:58px}
+nav b{font-weight:900;font-size:19px;white-space:nowrap}
+nav b span{color:#ff6b7f}
+nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:10px 10px;white-space:nowrap;border-radius:6px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.15);outline:none}
+@media(max-width:700px){nav .wrap{flex-wrap:wrap;gap:0;padding-top:6px}nav .links{margin-left:-10px;width:calc(100% + 10px)}}
+</style>
+<nav><div class="wrap"><b>TYGE <span>2028</span></b>
+<div class="links"><a href="#about">About</a><a href="#ticket">The Ticket</a><a href="#issues">Issues</a><a href="#first100">First 100 Days</a><a href="#cabinet">Cabinet</a><a href="#budget">Budget</a></div></div></nav>
+
+<style>
+.hero{background:var(--blue);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(44px,8vw,84px);letter-spacing:-.02em;margin-bottom:.15em}
+.hero .kicker{font-weight:700;font-size:18px;color:#ffb3be;margin-bottom:10px}
+.hero .slogan{font-size:clamp(24px,3.4vw,34px);font-weight:700;margin:0 0 18px}
+.hero p{color:#dfe6f3;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--red);color:#fff}
+.btn.alt{background:#fff;color:#0a3161}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.photo{aspect-ratio:4/5;border-radius:18px;display:grid;place-items:center;text-align:center;color:#fff;font-weight:700;position:relative;overflow:hidden;
+ background:repeating-linear-gradient(180deg,var(--red) 0 34px,#fff 34px 68px)}
+.photo .frame{background:rgba(10,49,97,.92);padding:22px 26px;border-radius:14px;max-width:80%}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block;border:6px solid #fff;border-radius:18px}
+.photo svg{width:84px;height:84px;display:block;margin:0 auto 10px;opacity:.9}
+.stripe{height:14px;background:repeating-linear-gradient(90deg,var(--red) 0 40px,#fff 40px 80px)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.photo{aspect-ratio:4/3}}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <div class="kicker">Independent candidate for President of the United States</div>
+   <h1>Tyge Corbitt</h1>
+   <p class="slogan">Built for What’s Next.</p>
+   <p>A new generation of leadership for a country that runs on technology. Safer kids online, stronger cyber defenses, fewer drugs on our streets, and a government that spends your money like it’s its own.</p>
+   <div class="btns"><a class="btn" href="#issues">See my plan</a><a class="btn alt" href="#ticket">Meet the ticket</a></div>
+  </div>
+  <div class="photo"><img src="tyge.jpg" alt="Tyge Corbitt"></div>
+ </div>
+ <div class="stripe"></div>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px}
+.quals{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.quals li{background:var(--soft);border-radius:12px;padding:14px 16px}
+.quals b{display:block;font-size:17px}
+.quals span{color:var(--mute);font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.gallery figure{margin:0}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:14px;border-bottom:6px solid var(--red)}
+.gallery figcaption{font-weight:700;margin-top:8px;font-size:15px}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.gallery{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="wrap">
+ <div class="about">
+  <div>
+   <h2>Why I’m running</h2>
+   <p>I grew up in Northern Virginia, went to Fairfax County Public Schools, and built my first online games when I was still a teenager. Making things that millions of kids use taught me something Washington still hasn’t figured out: the internet is where young people live now, and the rules haven’t caught up.</p>
+   <p>Our biggest threats today don’t always come with tanks. They come as ransomware that shuts down a hospital, fentanyl shipped in a package, or an app that wasn’t built with kids in mind. I’ve spent my career at the place where technology and security meet. That’s why I should be your next President.</p>
+   <p>I’m running as an independent because I believe most Americans agree on more than our politics admits. I’ll work with anyone, from either party, who wants to fix real problems.</p>
+  </div>
+  <div>
+   <h3>Qualifications</h3>
+   <ul class="quals">
+    <li><b>Founder of a game studio</b><span>Started making and publishing online games as a teenager</span></li>
+    <li><b>U.S. Army Cyber Officer, 8 years</b><span>Defended military networks from foreign hackers</span></li>
+    <li><b>Virginia State Senator</b><span>Wrote the state’s first law on kids’ app safety</span></li>
+    <li><b>B.S. Computer Science, Virginia Tech</b><span>Minor in Public Policy</span></li>
+   </ul>
+   <p class="note" style="margin-top:10px">Qualifications are fictional, for a class project.</p>
+  </div>
+ </div>
+ <div class="gallery" aria-label="Campaign photos">
+  <figure><img src="g1.jpg" alt="Tyge standing in a classroom"><figcaption>Ready to get to work</figcaption></figure>
+  <figure><img src="g2.jpg" alt="Tyge talking with a voter"><figcaption>Talking issues with a voter</figcaption></figure>
+  <figure><img src="g3.jpg" alt="Tyge with family and friends"><figcaption>With family and friends</figcaption></figure>
+ </div>
+</div></section>
+
+<style>
+#ticket{background:var(--soft)}
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.vp{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.avatar{flex:none;width:84px;height:84px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:900;font-size:28px;border:4px solid var(--red)}
+.vp h3{margin:0}.vp div span{color:var(--mute)}
+.balance{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.balance li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2px;background:var(--bg);border-radius:12px;overflow:hidden}
+.balance li>*{padding:12px 14px}
+.balance .t{grid-column:1/-1;background:var(--blue);color:#fff;font-weight:700;padding:8px 14px;font-size:15px}
+.balance .a{border-right:1px solid var(--line)}
+.balance small{display:block;color:var(--mute);font-size:13px;font-weight:700}
+.slogan-box{margin-top:28px;background:var(--red);color:#fff;border-radius:16px;padding:22px 24px}
+.slogan-box b{font-size:clamp(28px,4vw,40px);font-weight:900;display:block;line-height:1.1}
+@media(max-width:860px){.ticket{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="ticket"><div class="wrap">
+ <div class="ticket">
+  <div>
+   <h2>My running mate</h2>
+   <div class="vp"><div class="avatar">SC</div><div><h3>Gov. Spencer Cox</h3><span>Governor of Utah since 2021</span></div></div>
+   <p>Spencer Cox has served as a city councilmember, mayor, county commissioner, state legislator, lieutenant governor and now two-term governor of Utah. As chair of the National Governors Association, he led “Disagree Better,” a push to get leaders to argue respectfully instead of tearing each other down.</p>
+   <p>He’s a Republican joining an independent ticket, which shows voters this campaign really is about bringing the country together.</p>
+   <div class="slogan-box"><small style="font-weight:700;opacity:.85">Campaign slogan</small><b>Built for What’s Next.</b>#Tyge2028</div>
+  </div>
+  <div>
+   <h3>How Cox balances the ticket</h3>
+   <ul class="balance">
+    <li><div class="t">Experience</div><div class="a"><small>Tyge</small>Newer to national politics, tech and military background</div><div><small>Cox</small>Decades in local and state government, runs a whole state</div></li>
+    <li><div class="t">Region</div><div class="a"><small>Tyge</small>East Coast, suburban Northern Virginia</div><div><small>Cox</small>The West, a small farm town in rural Utah</div></li>
+    <li><div class="t">Party</div><div class="a"><small>Tyge</small>Independent</div><div><small>Cox</small>Republican, appeals to right-leaning voters</div></li>
+    <li><div class="t">Age</div><div class="a"><small>Tyge</small>Young, connects with first-time voters</div><div><small>Cox</small>Born 1975, connects with parents and older voters</div></li>
+    <li><div class="t">Background</div><div class="a"><small>Tyge</small>Coder, game developer, cyber officer</div><div><small>Cox</small>Farmer and lawyer</div></li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.pulpit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.post{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 10px 30px rgba(10,49,97,.12);max-width:520px;justify-self:center;width:100%}
+.post header{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.post .av{width:48px;height:48px;border-radius:50%;background:var(--red);color:#fff;font-weight:900;display:grid;place-items:center;flex:none}
+.post .nm{font-weight:700;line-height:1.2}.post .hd{color:var(--mute);font-size:14px}
+.post p{font-size:17px;margin:0 0 12px}
+.post .tag{color:#1d6fd6}
+.post .img{border-radius:12px;background:var(--blue);color:#fff;padding:22px;text-align:center;margin-bottom:12px}
+.post .img b{display:block;font-size:26px;font-weight:900;line-height:1.1}
+.post .img span{display:inline-block;margin-top:8px;background:var(--red);padding:4px 12px;border-radius:999px;font-weight:700;font-size:14px}
+.post footer{display:flex;gap:22px;color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding-top:10px;flex-wrap:wrap}
+@media(max-width:860px){.pulpit{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="pulpit"><div class="wrap pulpit">
+ <div>
+  <h2>Using the bully pulpit</h2>
+  <p>Teddy Roosevelt called the presidency a “bully pulpit,” meaning a powerful stage for speaking straight to the American people. A President can use that attention to rally public support, which puts pressure on Congress to act.</p>
+  <p>Today the pulpit is your phone. This post takes my kids’ online safety plan directly to parents, so they’ll push their members of Congress to back it.</p>
+  <p class="note">Mock social media post created for this project.</p>
+ </div>
+ <article class="post" aria-label="Mock social media post">
+  <header><div class="av">TC</div><div><div class="nm">Tyge Corbitt</div><div class="hd">@TygeCorbitt2028 · 2h</div></div></header>
+  <p>Parents shouldn’t need a computer science degree to keep their kids safe online. On Day 1, I’ll sign an executive order making the apps our kids use safer by design. Call your senator and tell them to make it permanent. <span class="tag">#Tyge2028 #BuiltForWhatsNext</span></p>
+  <div class="img"><b>Safe by design.<br>Day 1.</b><span>TYGE 2028</span></div>
+  <footer><span>4.1K replies</span><span>12.8K reposts</span><span>61.2K likes</span><span>1.9M views</span></footer>
+ </article>
+</div></section>
+
+<style>
+#issues{background:var(--blue);color:#fff}
+#issues .lead{color:#dfe6f3}
+.issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.issue{background:var(--bg);color:var(--ink);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.issue .n{font-weight:900;color:var(--red);font-size:15px;margin-bottom:6px}
+.issue h3{font-size:24px}
+.power{margin-top:auto;background:var(--soft);border-radius:12px;padding:14px 16px}
+.power b{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 12px;font-size:14px;margin-bottom:6px}
+.power i{font-style:normal;font-size:13px;font-weight:700;color:var(--mute);margin-left:6px}
+.power p{margin:0;font-size:15px}
+.issue ul{padding-left:20px;margin:0 0 16px}
+.issue li{margin-bottom:6px}
+@media(max-width:860px){.issues{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="issues"><div class="wrap">
+ <h2>Four problems. Four plans.</h2>
+ <p class="lead">Each solution uses a real power of the presidency, so these aren’t just promises. They’re a plan for how I’d actually get them done.</p>
+ <div class="issues" id="issueList"></div>
+</div></section>
+
+<style>
+.steps{list-style:none;padding:0;margin:28px 0 0;position:relative}
+.steps::before{content:"";position:absolute;left:43px;top:10px;bottom:10px;width:4px;background:var(--line);border-radius:2px}
+.steps li{display:grid;grid-template-columns:90px minmax(0,1fr);gap:18px;padding:0 0 22px;position:relative}
+.steps .d{background:var(--red);color:#fff;font-weight:900;border-radius:12px;text-align:center;padding:8px 4px;line-height:1.1;font-size:15px;height:max-content;position:relative}
+.steps h3{font-size:19px;margin:6px 0 4px}
+.steps p{margin:0;color:var(--mute)}
+</style>
+<section id="first100"><div class="wrap">
+ <h2>My first 100 days</h2>
+ <p>Inauguration Day is January 20, 2029. Here’s what happens next.</p>
+ <ol class="steps" id="stepList"></ol>
+</div></section>
+
+<style>
+#cabinet{background:var(--soft)}
+.cab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.card{background:var(--bg);border-radius:18px;padding:24px;border-top:6px solid var(--red)}
+.card .avatar{width:64px;height:64px;font-size:22px;border-width:3px;margin-bottom:14px}
+.card .role{font-weight:700;color:var(--red);font-size:15px}
+.card h3{margin:4px 0 10px}
+.card p{font-size:15px;margin:0 0 10px}
+@media(max-width:900px){.cab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cabinet"><div class="wrap">
+ <h2>My cabinet picks</h2>
+ <p>The appointment power lets the President choose who runs each executive department. The Senate then gives its “advice and consent,” confirming each nominee by majority vote. I picked experts over party loyalists, because each one matches an issue I’m running on.</p>
+ <div class="cab" id="cabList"></div>
+</div></section>
+
+<style>
+.budget{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.bars{display:grid;gap:22px}
+.bar .top{display:flex;justify-content:space-between;gap:12px;font-weight:700;margin-bottom:6px}
+.bar .top span:last-child{color:var(--red);font-weight:900;font-size:22px;line-height:1}
+.track{height:22px;background:var(--soft);border-radius:999px;overflow:hidden}
+.fill{height:100%;background:var(--blue);border-radius:999px}
+.bar p{font-size:15px;color:var(--mute);margin:8px 0 0}
+.explain{background:var(--soft);border-radius:16px;padding:20px 22px}
+.explain p:last-child{margin:0}
+@media(max-width:860px){.budget{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="budget"><div class="wrap">
+ <div class="budget">
+  <div>
+   <h2>My budget proposal</h2>
+   <div class="explain">
+    <p><b>How it works:</b> Every year the President sends Congress a budget proposal. Congress holds the “power of the purse,” so it can change my plan before passing spending bills, usually after a lot of debate and bargaining.</p>
+    <p><b>Discretionary</b> spending is the part Congress decides each year, unlike <b>mandatory</b> spending such as Social Security and Medicare, which is set by existing law. These are the three areas where I’m asking for the biggest discretionary increases.</p>
+   </div>
+   <p class="note" style="margin-top:10px">Dollar amounts are proposed figures for this project.</p>
+  </div>
+  <div class="bars" id="barList"></div>
+ </div>
+</div></section>
+
+<style>
+footer.site{background:var(--blue);color:#dfe6f3;padding:40px 0 48px}
+footer.site b{color:#fff;font-size:22px;font-weight:900}
+footer.site p{font-size:14px;margin:8px 0 0}
+</style>
+<div class="stripe"></div>
+<footer class="site"><div class="wrap">
+ <b>Tyge Corbitt for President · 2028</b>
+ <p>Built for What’s Next.</p>
+ <p>A fictional campaign website created for a high school government class project. The real people named here have not endorsed or joined this campaign.</p>
+</div></footer>
+
+<script>
+{
+const issues=[
+ {t:"Keeping kids safe online",why:"Kids spend hours a day on apps, games and AI chatbots that were built to keep them scrolling, not to keep them safe.",plan:["Require apps and AI chatbots used by kids to have the safest settings turned on by default","Direct the FTC to crack down on apps that collect kids’ data without permission","Have federal agencies only buy tech from companies that meet the new kids’ safety standards"],p:"Executive Order",k:"Informal power",how:"An executive order is a directive to federal agencies that carries the force of law without a vote in Congress. I can act on Day 1, then use my order as a model for Congress to pass a permanent law, since a future president could undo an order."},
+ {t:"Stopping the fentanyl crisis",why:"Fentanyl is the deadliest drug threat in America, and most of it is made from chemicals shipped in from other countries.",plan:["Negotiate a North American Fentanyl Treaty with Mexico and Canada","Share intelligence and run joint task forces against trafficking networks","Track the chemicals used to make fentanyl from factory to border"],p:"Treaty Power",k:"Formal power",how:"The Constitution lets the President make treaties with other nations, as long as two-thirds of the Senate approves. A treaty locks all three countries into working together long after my term ends."},
+ {t:"Defending America from cyberattacks",why:"Hackers, many backed by foreign governments, have shut down hospitals, pipelines and school systems with ransomware.",plan:["Order U.S. Cyber Command to go after ransomware gangs before they strike","Have the military help protect the power grid and water systems","Treat a major cyberattack on our infrastructure as an attack on the nation"],p:"Commander in Chief",k:"Formal power",how:"As Commander in Chief, the President directs the armed forces, including U.S. Cyber Command. I can order cyber defenses and operations against foreign threats right away."},
+ {t:"Cutting wasteful spending",why:"Spending bills often get stuffed with unrelated pet projects, adding to a national debt that our generation will have to pay back.",plan:["Reject spending bills loaded with unrelated earmarks","Ask Congress to keep each bill to one subject","Publish an online tracker showing where every dollar goes"],p:"Veto Power",k:"Formal power",how:"The veto lets the President reject a bill passed by Congress. Congress can only override it with a two-thirds vote in both chambers, so a veto threat pushes lawmakers to send me cleaner bills."}
+];
+document.getElementById('issueList').innerHTML=issues.map((x,i)=>`<article class="issue"><div class="n">Issue ${i+1}</div><h3>${x.t}</h3><p>${x.why}</p><ul>${x.plan.map(l=>`<li>${l}</li>`).join('')}</ul><div class="power"><b>${x.p}</b><i>${x.k}</i><p>${x.how}</p></div></article>`).join('');
+
+const steps=[
+ ["Day 1","Sign the kids’ online safety executive order","My first act as President: safer apps and AI for kids, starting immediately."],
+ ["Day 1","Send my cabinet nominations to the Senate","Gen. Paul Nakasone, Jen Easterly and Sal Khan, so my team can get to work fast."],
+ ["Week 1","Order a cyber defense review","Direct Cyber Command and Homeland Security to report on the biggest threats to hospitals, schools and the power grid within 30 days."],
+ ["Day 30","Host a North American fentanyl summit","Meet with the leaders of Mexico and Canada to begin negotiating the fentanyl treaty."],
+ ["Day 45","Address a joint session of Congress","Lay out my agenda to Congress and the country, and ask lawmakers to turn my executive order into law."],
+ ["Day 60","Submit my first budget to Congress","Prioritize cybersecurity, education and fighting fentanyl."],
+ ["Day 100","Report back to the American people","Post a public report card online: what got done, what didn’t, and what’s next."]
+];
+document.getElementById('stepList').innerHTML=steps.map(s=>`<li><div class="d">${s[0]}</div><div><h3>${s[1]}</h3><p>${s[2]}</p></div></li>`).join('');
+
+const cab=[
+ ["PN","Secretary of Defense","Gen. Paul Nakasone (Ret.)","A retired four-star Army general who led both U.S. Cyber Command and the National Security Agency, with more than 30 years in cyber operations and intelligence.","Why him: few people know more about defending America in cyberspace, and he’ll carry out my cyber plan. Because he retired from the Army in 2024, Congress would need to approve a waiver, since the law asks a Defense Secretary to be out of uniform for 7 years."],
+ ["JE","Secretary of Homeland Security","Jen Easterly","An Army veteran who ran the Cybersecurity and Infrastructure Security Agency from 2021 to 2025 and now leads RSAC, the world’s biggest cybersecurity conference.","Why her: Homeland Security handles both cyber protection and the border, so she’s the right leader for two of my four issues."],
+ ["SK","Secretary of Education","Sal Khan","Founder of Khan Academy, the free online learning nonprofit used by more than 200 million people around the world, and a leader on using AI safely in classrooms.","Why him: he’s an educator, not a politician, and he knows how to make technology help kids learn instead of hurting them."]
+];
+document.getElementById('cabList').innerHTML=cab.map(c=>`<article class="card"><div class="avatar">${c[0]}</div><div class="role">${c[1]}</div><h3>${c[2]}</h3><p>${c[3]}</p><p><b>${c[4]}</b></p></article>`).join('');
+
+const bars=[
+ ["Education",6,"Hire more school counselors, train teachers to use AI tutoring tools, and expand computer science classes in every high school."],
+ ["Fighting fentanyl",4,"Scanners that detect drugs at every port of entry, plus more treatment programs to help people recover from addiction."],
+ ["Cybersecurity",3,"More funding for CISA and Cyber Command, and grants to help hospitals and schools protect themselves from hackers."]
+];
+document.getElementById('barList').innerHTML=bars.map(b=>`<div class="bar"><div class="top"><span>${b[0]}</span><span>+$${b[1]}B</span></div><div class="track"><div class="fill" style="width:${b[1]/6*100}%"></div></div><p>${b[2]}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
